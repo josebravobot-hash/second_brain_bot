@@ -1,0 +1,23 @@
+{
+  "eventos": [],
+  "tareas": [
+    {
+      "id": 1776543315,
+      "texto": "Comprar leche",
+      "fecha_limite": null,
+      "completada": false,
+      "creada": "2026-04-18 17:15"
+    },
+    {
+      "id": 1776543364,
+      "texto": "Entregar informe",
+      "fecha_limite": "19/04",
+      "completada": false,
+      "creada": "2026-04-18 17:16"
+    }
+  ],
+  "config": {
+    "hora_notificacion": "09:00",
+    "chat_id": 1692734223
+  }
+}
